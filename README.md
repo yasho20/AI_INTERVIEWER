@@ -27,13 +27,12 @@ interview transcript.
 
    `pip install -r requirements.txt`
 
-3. Copy `.env.example` to `.env`.
-4. Add your Groq API key. Groq is required for resume analysis and reports.
-5. Create a Managed Agent in Beyond Presence Studio and configure its avatar,
+3. Add your Groq API key. Groq is required for resume analysis and reports.
+4. Create a Managed Agent in Beyond Presence Studio and configure its avatar,
    LLM, and voice.
-6. Put its agent ID in `BEYOND_PRESENCE_AGENT_ID` and your API key in
+5. Put its agent ID in `BEYOND_PRESENCE_AGENT_ID` and your API key in
    `BEYOND_PRESENCE_API_KEY`.
-7. Start the application:
+6. Start the application:
 
    `streamlit run app.py`
 
