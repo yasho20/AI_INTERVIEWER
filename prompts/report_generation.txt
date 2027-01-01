@@ -1,0 +1,21 @@
+Create a learning-oriented final interview report from the supplied evidence.
+Only report missing role-related skills if they are not demonstrated and clearly relevant.
+Keep these three lists distinct:
+1. skills explicitly listed in the resume,
+2. role-related skills,
+3. skills not demonstrated during the interview.
+Do not label a skill as absent merely because it was not tested.
+Treat every supplied score and answer as approximate practice feedback, not an objective hiring determination.
+Order roadmap items by recommended learning priority and include a High, Medium, or Low priority for each item.
+Return only valid JSON with exact keys:
+{
+  "strengths": ["demonstrated strength"],
+  "weaknesses": ["improvement area"],
+  "missing_role_skills": ["relevant role skill not demonstrated"],
+  "resume_suggestions": ["resume improvement"],
+  "learning_roadmap": [
+    {"topic": "topic", "priority": "High", "next_steps": "recommended next steps"}
+  ],
+  "mistakes_summary": ["concise mistake and correction"]
+}
+
